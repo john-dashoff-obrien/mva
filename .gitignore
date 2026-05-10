@@ -1,0 +1,170 @@
+# ============================================================
+# Python
+# ============================================================
+
+# Bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker caches
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ============================================================
+# Secrets and credentials
+# ============================================================
+# Never commit API keys, passwords, or credentials
+
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Anthropic / OpenAI / cloud provider tokens often stored here
+.anthropic
+.openai
+
+# SSH keys (in case anyone accidentally puts one in the repo)
+id_rsa
+id_ed25519
+*.ppk
+
+# ============================================================
+# MVA-specific data
+# ============================================================
+
+# Audio files — large, regenerable from RSS, no need to commit
+data/audio_cache/
+data/audio/
+*.mp3
+*.m4a
+*.wav
+*.opus
+*.ogg
+
+# Raw transcripts — large, regenerable from audio, no need to commit
+data/transcripts/
+data/transcripts_raw/
+
+# Intermediate processing files
+data/chunks/
+data/temp/
+
+# Local SQLite databases (if used)
+*.sqlite
+*.sqlite3
+*.db
+
+# Lambda Labs scripts/configs that contain instance IPs or tokens
+lambda_config.local.*
+
+# ============================================================
+# Operating system files
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.nfs*
+
+# ============================================================
+# Editor / IDE files
+# ============================================================
+
+# VSCode (most settings should be committed; user-specific are not)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+# JetBrains (PyCharm, IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================
+# Logs and runtime files
+# ============================================================
+
+*.log
+logs/
+runtime/
+*.pid
+
+# ============================================================
+# Documentation builds
+# ============================================================
+
+docs/_build/
+site/
+
+# ============================================================
+# Notes for committed data
+# ============================================================
+# The following SHOULD be committed (not ignored):
+# - data/extractions.csv      (your extracted recommendations)
+# - data/returns.csv          (computed returns)
+# - reports/*.md              (generated weekly reports)
+# - notebooks/*.ipynb         (analysis notebooks)
+# - PLAN.md, README.md, CLAUDE.md
+# - src/**/*.py               (all source code)
+# - requirements.txt          (Python dependencies)
